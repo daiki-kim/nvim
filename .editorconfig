@@ -1,0 +1,6 @@
+root = true
+
+# Match .stylua.toml so that typing and formatting use the same indent.
+[*.lua]
+indent_style = space
+indent_size = 2
